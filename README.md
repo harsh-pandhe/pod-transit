@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="docs/assets/hero_bento.png" alt="pod-transit — Personal Rapid Transit Digital Twin & RL Dispatch" width="100%" />
+</div>
+
+<div align="center">
 
 # PodFlow Command Nexus — Personal Rapid Transit (PRT) Digital Twin
 
